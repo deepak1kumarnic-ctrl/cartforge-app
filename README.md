@@ -2,7 +2,7 @@
 
 A modern, industry-style e-commerce storefront UI — **frontend only**, no backend or database. Built with React + Vite.
 
-## Features
+## Featuresss
 
 - **Home** — hero banner, category/search/price filters, sortable product grid, 8 seeded products across 6 categories
 - **Login / Register** — client-side form validation, demo auth (any valid email/password combo works), session persisted in `localStorage`
